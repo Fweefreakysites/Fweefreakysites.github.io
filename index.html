@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Tech Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+
+    <header>
+        <nav id="navbar">
+            <div class="logo">NEO<span>TECH</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">ENGINEERING THE <span>FUTURE</span></h1>
+                <p class="hero-subtitle">High-end solutions for the next generation of digital excellence.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Get Started</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glow-circle"></div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">About Us</h2>
+                <div class="about-content">
+                    <div class="about-text" data-aos="fade-right">
+                        <h3>Visionary Tech for the Modern World</h3>
+                        <p>We are a collective of forward-thinking designers and engineers dedicated to pushing the boundaries of what's possible. Our approach combines cutting-edge technology with aesthetic excellence.</p>
+                        <p>In a world that never stops evolving, we provide the tools and platforms that define the future. Experience the synergy of form and function.</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                    <div class="about-stats" data-aos="fade-left">
+                        <div class="stat-card">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Global Partners</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card" data-aos="zoom-in">
+                        <div class="project-img">
+                            <div class="placeholder-img"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Quantum UI</h3>
+                            <p>A high-performance design system for decentralized applications.</p>
+                            <a href="#" class="project-link">Explore →</a>
+                        </div>
+                    </div>
+                    <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="project-img">
+                            <div class="placeholder-img"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Cyber-Grid</h3>
+                            <p>Next-gen infrastructure monitoring with real-time analytics.</p>
+                            <a href="#" class="project-link">Explore →</a>
+                        </div>
+                    </div>
+                    <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="project-img">
+                            <div class="placeholder-img"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Aero-Node</h3>
+                            <p>Advanced cloud computing platform for autonomous systems.</p>
+                            <a href="#" class="project-link">Explore →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Showcase</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-aos="flip-left">
+                        <div class="placeholder-img"></div>
+                    </div>
+                    <div class="gallery-item" data-aos="flip-left" data-aos-delay="100">
+                        <div class="placeholder-img"></div>
+                    </div>
+                    <div class="gallery-item" data-aos="flip-left" data-aos-delay="200">
+                        <div class="placeholder-img"></div>
+                    </div>
+                    <div class="gallery-item" data-aos="flip-left" data-aos-delay="300">
+                        <div class="placeholder-img"></div>
+                    </div>
+                    <div class="gallery-item" data-aos="flip-left" data-aos-delay="400">
+                        <div class="placeholder-img"></div>
+                    </div>
+                    <div class="gallery-item" data-aos="flip-left" data-aos-delay="500">
+                        <div class="placeholder-img"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+                <div class="contact-container">
+                    <div class="contact-info" data-aos="fade-right">
+                        <h3>Let's build the future together.</h3>
+                        <p>Have a project in mind or just want to say hello? Drop us a message.</p>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">hello@neotech.vision</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Location:</span>
+                            <span class="info-value">Digital Frontier, VR 0101</span>
+                        </div>
+                    </div>
+                    <form class="contact-form" data-aos="fade-left" onsubmit="return false;">
+                        <div class="form-group">
+                            <input type="text" placeholder="Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">NEO<span>TECH</span></div>
+                    <p>Pioneering the next era of technological advancement.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-link">TW</a>
+                        <a href="#" class="social-link">LN</a>
+                        <a href="#" class="social-link">GH</a>
+                        <a href="#" class="social-link">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 NEOTECH. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
